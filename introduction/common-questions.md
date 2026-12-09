@@ -6,10 +6,6 @@ description: >-
 
 # Common questions
 
-Short answers to the questions most often raised, including objections to the central argument, with links to the full explanations.
-
-
-
 ## Can an unjust rule still be law?
 
 Yes, in the sense that a legal system can recognise it as valid and enforce it. Validity and legitimacy are different questions. A rule can be properly enacted and still lack moral authority, which is why laws should be tested against first principles rather than accepted because they were passed. See [what are laws?](../understanding-law/what-are-laws.md)
