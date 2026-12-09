@@ -1,9 +1,3 @@
----
-description: >-
-  Why these pages were written, their starting commitments, and how to read and
-  challenge them.
----
-
 # Foreword and disclaimers
 
 ## Foreword

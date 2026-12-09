@@ -1,9 +1,3 @@
----
-description: >-
-  What people may rightly require of one another, even when they disagree about
-  how to live.
----
-
 # Overview
 
 <figure><img src=".gitbook/assets/law-header.png" alt=""><figcaption></figcaption></figure>

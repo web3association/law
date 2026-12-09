@@ -1,9 +1,3 @@
----
-description: >-
-  The main sources behind these pages, grouped by topic, pairing primary texts
-  with scholarship.
----
-
 # Sources and further reading
 
 These sources support the main claims made across these pages and include competing views. Primary legal texts are listed alongside scholarship. Core reading comes first, followed by further reading by topic. Closely related sources are linked together in one entry.

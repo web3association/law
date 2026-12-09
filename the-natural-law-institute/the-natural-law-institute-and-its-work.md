@@ -18,7 +18,7 @@ Two bodies have used the name. The Natural Law Institute at the University of No
 
 ## What problem is it trying to solve?
 
-The Institute argues that much modern law is undecidable: its terms are vague enough that outcomes depend on the discretion of whoever applies them. Its aim is a method that makes legal questions decidable, so that a dispute can be resolved by testing claims against observable facts and agreed criteria rather than by the preferences of judges or legislators. It describes its work as “the science of universal decidability applied to law, government, economy, policy, and civilization”.
+The Institute argues that much modern law is undecidable: its terms are vague enough that outcomes depend on the discretion of whoever applies them. Its aim is a method that makes legal questions decidable, so that a dispute can be resolved by testing claims against observable facts and agreed criteria rather than by the preferences of judges or legislators. It describes its work as "the science of universal decidability applied to law, government, economy, policy, and civilization".
 
 
 

@@ -1,7 +1,3 @@
----
-description: Definitions of the terms used across these pages.
----
-
 # Glossary
 
 These definitions describe how terms are used across these pages. Terms are listed alphabetically.
