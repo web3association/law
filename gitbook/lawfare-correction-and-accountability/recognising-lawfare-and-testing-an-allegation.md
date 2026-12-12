@@ -8,13 +8,13 @@ description: >-
 
 Lawfare is the use of law and legal process as a weapon against opponents rather than as a means of justice. It is a serious charge, and because it is easily made, it needs to be tested as carefully as the laws it criticises.
 
-
+<br>
 
 ## What does lawfare mean?
 
 The term was popularised in 2001 by Charles Dunlap, a US Air Force lawyer, to describe the use of law as a weapon in armed conflict. It is now used more widely for the use of legal rules and proceedings to defeat political opponents, silence critics or suppress a particular people. In that wider sense, lawfare can work through the content of a law, through the way it is enforced, or through the cost of the proceedings themselves.
 
-
+<br>
 
 ## Three claims, three kinds of evidence
 
@@ -26,13 +26,13 @@ An allegation of lawfare usually combines three different claims, and each needs
 
 Keeping the claims separate makes an allegation more credible. A sound law applied selectively calls for a different remedy from an unsound law applied evenly.
 
-
+<br>
 
 ## When proceedings themselves impose the burden
 
 Investigation, arrest, bail conditions, legal fees and years of uncertainty are punishments in themselves, whatever the verdict. Strategic lawsuits against public participation, often called SLAPPs, use the cost of litigation to silence journalists and campaigners. Some jurisdictions now let courts dismiss such claims early. Many US states have anti-SLAPP laws, and the European Union adopted a directive against them in 2024.
 
-
+<br>
 
 ## Liberal-leaning laws presented as universal
 
@@ -44,25 +44,25 @@ A particular concern in many Western countries is liberal-leaning laws that pres
 
 Each can be tested. Does the law protect a universal interest, such as freedom from violence or fraud, or a preference? Would its supporters accept the same law if their opponents decided what counts as offensive or harmful? Is there a narrower rule, such as a prohibition on threats and incitement to violence, that would protect the universal interest without restricting peaceful advocacy? A law that fails these tests and is used to suppress dissenting views is a strong candidate for lawfare.
 
-
+<br>
 
 ## The same test reversed
 
 The same standard must apply when the positions are reversed. Suppose a nationalist government restricts liberal advocacy: it bans organisations that campaign for open immigration, or prosecutes speech that criticises the nation's founding people. The same three questions apply, and such laws would fail them for the same reasons. A test that condemns only the other side's laws is not a test.
 
-
+<br>
 
 ## Speech, protest and association
 
 Speech, protest and association deserve particular attention, because they are how people argue for changes in the law. A law that restricts them restricts the means of correcting every other law. The defensible limits are those that protect universal interests: threats, incitement to violence, fraud, defamation that causes real harm, and obstruction of other people's rights. Restrictions beyond these should carry a heavy burden of justification.
 
-
+<br>
 
 ## Comparing like cases across political viewpoints
 
 Selective enforcement is best shown by comparison. Gather cases in which people with different views did similar things, such as holding a demonstration, publishing a comment or organising a group, and compare how the authorities responded: whether they investigated, arrested, charged and convicted, and how long each stage took. Consistent differences that track viewpoint and cannot be explained by differences in conduct are evidence of selective enforcement.
 
-
+<br>
 
 ## What evidence would change the assessment?
 

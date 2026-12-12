@@ -9,7 +9,7 @@ description: >-
 
 Two communities live side by side in one country. Call them Ashford and Brennan. They share the country's universal protections, including a prohibition on fraud, but make different choices about public language and land use. One dispute tests the shared protection. A second tests what happens when one community tries to impose its choices on the other.
 
-
+<br>
 
 ## Two communities in one country
 
@@ -17,13 +17,13 @@ Ashford is mostly liberal in outlook. It runs public services in the national la
 
 Both arrangements were chosen locally, and residents of either community are free to move to the other.
 
-
+<br>
 
 ## The protections they share
 
 Both communities prohibit murder, assault, theft and fraud, and both accept the national courts for disputes between them. A resident of either community has the same protection against being defrauded, whoever the other party is.
 
-
+<br>
 
 ## The decisions they make locally
 
@@ -34,13 +34,13 @@ Both communities prohibit murder, assault, theft and fraud, and both accept the 
 
 None of these choices imposes a cost on the other community. Each community bears the consequences of its own decisions.
 
-
+<br>
 
 ## A house sale across the boundary
 
 A seller in Brennan knows that their house has serious subsidence. The seller fills the cracks, repaints the walls and tells the buyer, a resident of Ashford, that the house has no structural problems. Six months after the sale, the buyer finds the defect. Repairs will cost £60,000.
 
-
+<br>
 
 ## Who hears the case, what must be proved and what puts it right
 
@@ -52,7 +52,7 @@ Three separate questions arise.
 
 Suppose Ashford's courts usually order compensation and a fine for a first fraud of this size, while Brennan's usually add a short prison sentence. Both recognise the same wrong, and both make the buyer whole. The difference in punishment is a local choice within a shared protection. See [one wrong, several possible responses](../punishment-remedies-and-justice/one-wrong-several-possible-responses.md).
 
-
+<br>
 
 ## A national majority imposes one language policy
 
@@ -66,7 +66,7 @@ Apply the same tests used for the fraud.
 
 The law fails each test. The vote shows what the majority prefers. It does not show that the majority is entitled to impose it.
 
-
+<br>
 
 ## What the two disputes show
 

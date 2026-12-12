@@ -8,43 +8,43 @@ description: >-
 
 A good law can be explained, tested and defended to the people it binds. The method below turns the first principles into steps that anyone can apply, whether they support a proposal or oppose it.
 
-
+<br>
 
 ## State the rule and its purpose
 
 Write the rule precisely: who it applies to, what it requires or forbids, and what happens if it is broken. Then state its purpose and the harm it is meant to prevent. Many weak laws fail at this first step, because their purpose is stated vaguely or not at all.
 
-
+<br>
 
 ## Universal protection, convention or local choice?
 
 Decide which kind of rule it is. A universal protection must be justified by first principles and should apply to everyone. A convention needs only to be clear and shared. A local choice needs the support of the community that bears its consequences and must not breach a universal protection. A rule that claims to be universal while resting on a preference fails at this step.
 
-
+<br>
 
 ## Test the reasoning
 
 Check that the rule actually follows from its stated principle. Does it prevent the harm, or something else? Does it catch conduct the principle does not condemn? Does it leave out conduct the principle condemns just as strongly?
 
-
+<br>
 
 ## Apply the rule with the parties reversed
 
 Ask whether the people proposing the rule would accept it if their opponents administered it against them. Imagine the most hostile plausible official applying it. If the rule would then become a tool against its own authors, it either gives officials too much discretion or protects one side rather than a principle.
 
-
+<br>
 
 ## Check clarity, equal treatment and fair notice
 
 The legal philosopher Lon Fuller identified eight ways a system of rules can fail to be law at all: rules that are not general, not published, retroactive, unclear, contradictory, impossible to obey, constantly changing, or not applied as written. A good law avoids each of them. Above all, people should be able to know in advance what the law requires of them, and it should be applied in the same way to everyone in the same position.
 
-
+<br>
 
 ## Compare effectiveness, costs and narrower alternatives
 
 A sound principle can still produce a bad law. Ask what evidence shows that the rule will achieve its purpose, what it will cost to enforce, who will bear those costs and what side effects it may have. Then compare it with narrower alternatives. If a less restrictive rule would prevent the same harm, the broader one is not justified.
 
-
+<br>
 
 ## How laws fail the tests
 
@@ -56,7 +56,7 @@ A sound principle can still produce a bad law. Ask what evidence shows that the 
 * **Preference presented as principle** imposes one group's choices on everyone.
 * **Obsolescence** keeps a rule in force after its purpose has gone.
 
-
+<br>
 
 ## Apply the tests to three laws
 
@@ -66,7 +66,7 @@ A sound principle can still produce a bad law. Ask what evidence shows that the 
 
 The three examples expose different weaknesses: ambiguity in the first, unequal burdens in the second and the cost of enforcing an otherwise defensible rule in the third.
 
-
+<br>
 
 ## Say what would justify revision
 

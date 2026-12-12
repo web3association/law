@@ -8,7 +8,7 @@ description: >-
 
 Legal authority comes in layers. International law binds states, constitutions establish and limit government, statutes and regulations govern daily life, and regional and local bodies make rules within the powers given to them. How the layers relate depends on the legal system and on the question being asked.
 
-
+<br>
 
 ## Following a treaty claim into a domestic court
 
@@ -21,31 +21,31 @@ Suppose a country has ratified a treaty promising a fair hearing within a reason
 
 The same promise can therefore be powerful in one country and almost unenforceable in another.
 
-
+<br>
 
 ## Treaties, customary international law and peremptory norms
 
 International law has three main sources. Treaties bind the states that agree to them. Customary international law binds states through consistent practice accepted as law, even without a treaty. Peremptory norms, also called jus cogens, are rules no state may opt out of, such as the prohibitions on genocide, slavery and torture. Under the Vienna Convention on the Law of Treaties (1969), a treaty that conflicts with a peremptory norm is void. Peremptory norms are the closest existing international law comes to the idea of universal protections.
 
-
+<br>
 
 ## Constitutions and amendment
 
 A constitution establishes the institutions of government, divides power between them and usually protects certain rights. Most are written and entrenched, so they can be changed only by a special procedure such as a supermajority or a referendum. Amending the United States Constitution requires two-thirds of both houses of Congress and ratification by three-quarters of the states. The United Kingdom's constitution is not codified, and Parliament can in principle change any law by an ordinary majority. Entrenchment protects fundamental rules from temporary majorities, but it also makes a bad rule harder to correct.
 
-
+<br>
 
 ## National statutes and regulations
 
 Most law that affects daily life is made by national legislatures, and by ministers and agencies using delegated powers. A statute is valid only within the constitution. A regulation is valid only within the powers its parent statute gives.
 
-
+<br>
 
 ## Federal, regional and local powers
 
 In federal systems, such as the United States, Canada, Germany and Switzerland, the constitution divides power between the federal government and the states, provinces, Länder or cantons. In devolved systems, such as the United Kingdom, the national parliament grants powers to regional bodies such as the Scottish Parliament, and can in principle take them back. Local authorities usually exercise powers given by statute, such as planning and bylaws. Where a decision sits shapes who can make it and who can challenge it. See [how to choose the right level](../universal-national-regional-and-local-laws/how-to-choose-the-right-level.md).
 
-
+<br>
 
 ## What happens when obligations conflict?
 
@@ -55,13 +55,13 @@ In federal systems, such as the United States, Canada, Germany and Switzerland, 
 
 As a result, a state can be in breach of international law while acting lawfully under its own law.
 
-
+<br>
 
 ## Who can enforce the outcome?
 
 Domestic courts can order officials to act and can enforce their orders. International courts rely mainly on states choosing to comply, on reputation and on pressure from other states. That gap matters for the discussion of lawful escalation in [challenging a law and securing reform](../lawfare-correction-and-accountability/challenging-a-law-and-securing-reform.md).
 
-
+<br>
 
 ## Sovereignty and consent
 

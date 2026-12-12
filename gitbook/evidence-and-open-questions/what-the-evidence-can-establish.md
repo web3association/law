@@ -8,7 +8,7 @@ description: >-
 
 Some of the arguments made here are moral and some are predictions. A moral premise, such as the claim that no one may be enslaved, is tested by reasoning. No data could show that murder is acceptable, but argument can show whether a principle has been stated and applied consistently. A prediction, such as the claim that a penalty will deter fraud, is tested by evidence. The findings behind the predictions are of different strength, and each one below names what would count against it.
 
-
+<br>
 
 ## Well established
 
@@ -16,7 +16,7 @@ Some of the arguments made here are moral and some are predictions. A moral prem
 * **Restorative justice satisfies victims.** Systematic reviews of conferences in which offenders meet their victims find higher victim satisfaction than conventional prosecution alone, and modest reductions in reoffending. The evidence is stronger for violent offences than for property offences.
 * **Independent courts protect rights.** Independent courts and published reasons are associated with stronger protection of rights. Evidence that rights fared as well where courts answered to the government would count against this.
 
-
+<br>
 
 ## Supported but contested
 
@@ -24,7 +24,7 @@ Some of the arguments made here are moral and some are predictions. A moral prem
 * **Which level most law belongs at.** Applied to the US Code, the principles keep about half of federal statute law at national level and move most of the rest to regions, while the universal prohibitions make up about 0.2%. The split depends on judgements about titles that mix several kinds of law, and the estimate for a whole legal system rests on an assumption about the size of regional statute books. See [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md).
 * **Regions as testing grounds.** Differences between regions can show what works, and successful policies do spread. [Craig Volden's study](https://doi.org/10.1111/j.1540-5907.2006.00185.x) of the US Children's Health Insurance Program (2006) found that states were more likely to copy policies that had succeeded elsewhere than ones that had failed, although they followed states that resembled them politically, demographically and in their budgets more than their neighbours. Whether a shared national process for approving and evaluating regional trials yields better evidence than unplanned variation has not been tested systematically. Evidence that regions ignore evaluated results, or that planned trials teach no more than unplanned variation, would count against it. See [how to choose the right level](../universal-national-regional-and-local-laws/how-to-choose-the-right-level.md#sharing-a-decision-between-levels).
 
-
+<br>
 
 ## Largely untested
 
@@ -32,7 +32,7 @@ Some of the arguments made here are moral and some are predictions. A moral prem
 * **Collecting restitution.** Restitution orders are often not paid in full, so their value depends on enforcement, and evidence on how to collect them effectively is limited.
 * **The Natural Law Institute's methods.** Whether they make legal outcomes more predictable in practice has not been tested.
 
-
+<br>
 
 ## Research priorities
 

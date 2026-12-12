@@ -8,7 +8,7 @@ description: >-
 
 A law is a rule that a community will enforce, if necessary by force. That power needs a justification. The argument developed across these pages is that a good law starts from a harm people have reason to prevent, follows from a principle that holds whoever is in power, and leaves every other choice to the people it affects.
 
-
+<br>
 
 ## The argument
 
@@ -21,7 +21,7 @@ A law is a rule that a community will enforce, if necessary by force. That power
 
 Two consequences follow. A majority can choose between options that are all permissible, but it cannot vote away a universal protection. And the most logical law should be adopted even when a count of preferences points elsewhere, because a law has to be justifiable to the people it binds, including those who voted against it.
 
-
+<br>
 
 ## Three kinds of rule
 
@@ -31,7 +31,7 @@ Two consequences follow. A majority can choose between options that are all perm
 
 Many disputes about law are really disputes about which of these a rule belongs to. A rule presented as a universal protection may in fact be a local choice, and treating it as universal imposes one group's preference on everyone.
 
-
+<br>
 
 ## What follows from it
 
@@ -39,13 +39,13 @@ Many disputes about law are really disputes about which of these a rule belongs 
 * Local choices should be made at the level that bears their consequences, within the universal protections. See [how to choose the right level](../universal-national-regional-and-local-laws/how-to-choose-the-right-level.md) and [where each kind of law belongs](../universal-national-regional-and-local-laws/where-each-kind-of-law-belongs.md).
 * Laws that fail the tests can be challenged and corrected, and the people they harmed can be put right. See [challenging a law and securing reform](../lawfare-correction-and-accountability/challenging-a-law-and-securing-reform.md) and [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
 
-
+<br>
 
 ## Where reasonable disagreement remains
 
 The method does not settle everything. People can accept the same principles and still disagree about the evidence for a law's effects, about the hard cases at the edge of a universal protection, and about how much of the law is universal at all. Those questions are treated as open, and the pages that discuss them say what evidence would change the answer.
 
-
+<br>
 
 ## How the sections fit together
 

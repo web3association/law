@@ -8,7 +8,7 @@ description: >-
 
 The Natural Law Institute's most developed legal proposals concern the United States. They start from a diagnosis of where the US Constitution falls short and lead to a drafted replacement. Both are set out here in the Institute's own terms first, and then tested against the US constitutional system as it works.
 
-
+<br>
 
 ## The Institute's diagnosis: the holes in the US Constitution
 
@@ -21,7 +21,7 @@ In [The Holes in the Constitution](https://curtdoolittle.substack.com/p/the-hole
 
 The essay expects a future constitutional settlement to return many federal powers to the states. The Institute's [Master Talking Points](https://curtdoolittle.substack.com/p/natural-law-institute-master-talking) (May 2025) summarise the aim as restoring constitutional law to operational, decidable principles.
 
-
+<br>
 
 ## The drafted constitution and its rule of law
 
@@ -29,13 +29,13 @@ The Institute's working manuscript archive contains a drafted constitution, titl
 
 Its [article on the rule of law](https://naturallawinstitute.com/docs/part-xx-reforms-constitution/part-seven-the-reforms/article-ii-the-laws-of-man/rule-of-law/), last modified in February 2024, distinguishes rule of law, grounded in a natural law of reciprocity, from rule by law, rule by legislation and rule by men. It recognises seven categories of law: natural law, contract, constitution, findings of court, acts of the commons, acts of regulation and acts of command. And it sets criteria that legislation must meet, including that acts be limited in scope and carry sunset provisions, with penalties for violations scaled to a fraction of median household income.
 
-
+<br>
 
 ## The proposed reform in its own terms
 
 In its own terms, the proposal aims to make every act of government traceable to natural law through a hierarchy of sources, and to make legislation decidable by testing it against fixed criteria. Its sunset requirement matches the review and expiry steps in [reasoned law-making in practice](../deciding-laws/reasoned-law-making-in-practice.md). Its hierarchy places reciprocity above any legislature, much as the argument developed here places universal protections above any majority.
 
-
+<br>
 
 ## Who gains or loses authority, and who reviews
 
@@ -46,13 +46,13 @@ In its own terms, the proposal aims to make every act of government traceable to
 
 The central question is who reviews the reviewers. A system that gives courts the final say on whether laws satisfy natural law concentrates power in judges, and its safeguards depend on how judges are appointed and held to account. The draft's placeholders leave that question open. See [democracy, representation and the limits of majority rule](../deciding-laws/democracy-representation-and-the-limits-of-majority-rule.md).
 
-
+<br>
 
 ## Devolving power to the states
 
 The expectation that powers return to the states fits the argument for deciding questions at the level that bears their consequences. It also brings the same limits. States would need to respect universal protections for everyone within them, and decisions with effects across state lines, such as shared rivers and interstate commerce, would still need federal or joint rules. See [how to choose the right level](../universal-national-regional-and-local-laws/how-to-choose-the-right-level.md).
 
-
+<br>
 
 ## Prospects, safeguards and evidence of success
 

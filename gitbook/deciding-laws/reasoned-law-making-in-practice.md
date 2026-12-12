@@ -9,7 +9,7 @@ description: >-
 
 The method for testing a law is only useful if law-making gives it a place. The steps below follow one hypothetical proposal through the process. After a protest blocks access to a parliament building for several days, the government proposes a law restricting demonstrations nearby.
 
-
+<br>
 
 ## Publish the purpose, evidence and draft text
 
@@ -17,13 +17,13 @@ The government publishes the draft rule, its purpose and the evidence for it. Th
 
 Publishing all three lets opponents test the rule against its purpose. They can already ask whether serious disruption is defined, and whether a rule about access needs to cover every kind of disruption.
 
-
+<br>
 
 ## Hear affected people and competing proposals
 
 Demonstrators, residents, businesses, police and members of the parliament are invited to respond. Opponents propose a narrower alternative: a rule that keeps a defined route into the building clear at all times, with no other conditions on demonstrations. Both drafts are now on the table.
 
-
+<br>
 
 ## Scrutiny before enactment
 
@@ -35,25 +35,25 @@ An independent body, such as a parliamentary committee or a council of legal exp
 
 Review before enactment already exists in several countries. Finland's parliament has a Constitutional Law Committee that examines bills for their constitutionality before they pass, and France's Constitutional Council can review laws before they are promulgated.
 
-
+<br>
 
 ## Give reasons for the decision
 
 Whatever the legislature decides, it publishes its reasons, including why it rejected the alternatives. If it adopts the broad version, it must explain why the narrower one would not work. Reasons create a record that courts, reviewers and future legislators can test.
 
-
+<br>
 
 ## Review the effects
 
 The law includes a review clause. After two years, an independent reviewer reports on how often conditions were imposed, on which demonstrations, and whether access was kept clear. The review asks the question set when the law was made: did it achieve its purpose, and at what cost?
 
-
+<br>
 
 ## Amend, repeal or let the law expire
 
 If the review finds that conditions fell mostly on demonstrators of one political persuasion, or that access was never threatened again, the law should be amended or repealed. A sunset clause, under which the law lapses unless it is renewed, puts the burden on its supporters to show that it is still needed. Changing a rule that people have relied on raises questions of notice, phasing and compensation, covered in [changing the rules fairly](changing-the-rules-fairly.md).
 
-
+<br>
 
 ## Learning from regional trials
 
