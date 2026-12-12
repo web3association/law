@@ -8,7 +8,7 @@ description: >-
 
 Many arguments about law turn on what a law actually says. The steps below help check a legal claim at its source. The links are to official or widely used free sources.
 
-
+<br>
 
 ## Finding constitutions, legislation and treaties
 
@@ -18,13 +18,13 @@ Many arguments about law turn on what a law actually says. The steps below help 
 * **EU law:** [EUR-Lex](https://eur-lex.europa.eu).
 * **Treaties:** the [United Nations Treaty Collection](https://treaties.un.org) records treaties and which states have signed and ratified them, including any reservations.
 
-
+<br>
 
 ## Finding the text in force on a given date
 
 Laws are amended constantly, and the version in force when something happened may differ from today's. legislation.gov.uk offers point-in-time versions of most UK legislation, showing the text as it stood on a chosen date, with notes on amendments not yet incorporated. For other jurisdictions, check the official consolidated text and its history of amendments. Citing an outdated version is one of the most common errors in legal arguments.
 
-
+<br>
 
 ## Reading judgments and checking whether they still stand
 
@@ -35,7 +35,7 @@ Laws are amended constantly, and the version in force when something happened ma
 
 A judgment is authority only if it has not been overturned on appeal, overruled by a later decision or superseded by legislation. Search for later cases that cite it before relying on it. When reading a judgment, separate the reasoning necessary to the decision from remarks made in passing, which do not bind later courts.
 
-
+<br>
 
 ## Comparative legal data and its limits
 

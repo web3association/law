@@ -8,13 +8,13 @@ description: >-
 
 A first principle is a starting point that does not depend on any particular law, culture or majority. The principles here are offered as premises, with the reasoning behind each, so that anyone can test them.
 
-
+<br>
 
 ## What counts as a first principle?
 
 A first principle should meet three conditions. It should be acceptable to people whatever they want from life, because it protects the conditions for pursuing anything at all. It should survive the reversed-positions test, so that the people asserting it would accept it when it is applied against them. And it should be specific enough to decide cases. A general call to be fair is not a first principle. A rule against taking what another person has made or lawfully acquired is.
 
-
+<br>
 
 ## Bodily integrity and freedom from coercion
 
@@ -22,7 +22,7 @@ Every plan a person has depends on being alive, unharmed and free to act. Killin
 
 Coercion is broader than violence. Threats, blackmail and confinement all replace a person's choice with someone else's. The principle is that no one may impose their will on another person's body or liberty without consent, except to prevent or remedy a breach of the same principle, as in self-defence or lawful arrest.
 
-
+<br>
 
 ## Possession, ownership and competing claims
 
@@ -30,19 +30,19 @@ People need security in what they have made, bought or been given, because witho
 
 The reversed-positions test is powerful here but not complete. It can expose a double standard, such as a rule that lets one group's land be taken without compensation while another group's land is protected. It cannot by itself settle who has the just claim to a disputed piece of land in the first place. That depends on evidence of acquisition, transfer and possession, and on rules about how long a claim survives. Questions about the value of land itself, as distinct from what is built on it, are taken up in the [Land](https://land.economy2.org) resource. How law divides ownership into separate rights, and the limits it already sets on them, is set out in [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
 
-
+<br>
 
 ## Consent, deception and voluntary exchange
 
 An exchange benefits both sides only when both understand what they are agreeing to. Fraud breaks that condition: the victim consents to one thing and gets another. That is why fraud is treated as a form of theft. Consent obtained by deception, or by withholding facts one party is obliged to disclose, is not real consent.
 
-
+<br>
 
 ## Truthful testimony
 
 Courts, contracts and markets all depend on people telling the truth when it matters. False evidence in court, false statements in a sale and false accounts to investors each shift costs onto the people who relied on them. A duty of truthful testimony, limited to statements on which others are entitled to rely, follows from the same principle as the prohibition on fraud. It is also central to the Natural Law Institute's approach. See [the Natural Law Institute and its work](../the-natural-law-institute/the-natural-law-institute-and-its-work.md).
 
-
+<br>
 
 ## The test of reversed positions
 
@@ -50,13 +50,13 @@ The reversed-positions test asks whether the people proposing a rule would accep
 
 The test does two jobs. It filters out rules that protect one side rather than a principle. And it identifies rules that everyone can accept, because each person gains as much from them as they are constrained by them.
 
-
+<br>
 
 ## When principles pull in different directions
 
 The principles can conflict. Self-defence uses force to protect bodily integrity. Taxation takes property to fund the courts that protect property. Quarantine restricts liberty to protect others from harm. In each case, the justification has to show that the restriction prevents a greater breach of the same principles, that it is the narrowest restriction that would work, and that it applies equally to everyone in the same position.
 
-
+<br>
 
 ## Where principles stop and choices begin
 

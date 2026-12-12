@@ -8,7 +8,7 @@ description: >-
 
 Every reform changes rules that someone has relied on. A land value tax changes the return on land that owners bought at prices set under the old rules. Replacing taxes on work changes the plans of workers and savers. A holding charge on money changes the cost of keeping savings in cash. Converting a company to a contributionist structure changes what existing shareholders own. Changing citizenship rules changes who can belong. Law does not forbid any of these changes, but it does constrain how they are made. The sections below set out what people are entitled to rely on, the tools that make a transition fair, and how they apply to the reforms proposed in the related resources.
 
-
+<br>
 
 ## Looking forward and looking back
 
@@ -18,7 +18,7 @@ A law that applies only from the day it takes effect is prospective. A law that 
 * **Tax and civil law.** Retrospective change is allowed but disfavoured. In United States v. Carlton (1994) the US Supreme Court upheld a change to an estate tax deduction that applied retroactively for a little over a year, because the period was modest and Congress was correcting what it saw as a mistake. In National and Provincial Building Society v United Kingdom (1997) the European Court of Human Rights accepted retrospective legislation that stopped building societies using a technical defect in tax regulations to recover tax they had paid.
 * **Most reforms.** The ordinary case is prospective change. The new rule applies to future conduct, even though it affects the value of things people already own. A land value tax applies only to land held after it starts, but it lowers the price of land bought before it was announced.
 
-
+<br>
 
 ## What people are entitled to rely on
 
@@ -28,7 +28,7 @@ No one has a right that the law will stay the same. Legislatures can change tax 
 * **Property already held.** Rights a person already holds, such as land, shares or an accrued pension, are protected against being taken without compensation. Changing the rules for the future, including by taxing what people own, is generally not a taking. See [what ownership means in law](../understanding-law/what-ownership-means-in-law.md).
 * **Status already granted.** Citizenship, permanent residence and licences already issued are protected against arbitrary withdrawal, and international law restricts the withdrawal of citizenship in particular. See [citizenship, membership and equal treatment in law](citizenship-membership-and-equal-treatment.md).
 
-
+<br>
 
 ## Tools for a fair transition
 
@@ -44,7 +44,7 @@ When a reform changes rules that people relied on, several tools can spread the 
 | Choice                       | Makes the new arrangement available without forcing it on existing holders | Reforms to private arrangements, such as company structures, where the old form can continue alongside the new            |
 | Compensation                 | Pays for losses caused by the change                                       | Property taken, a specific promise broken, or a heavy loss concentrated on a small group                                  |
 
-
+<br>
 
 ## Who should bear the cost of change?
 
@@ -57,7 +57,7 @@ A workable position follows from the principles used throughout these pages:
 * Hardship relief should go to people who cannot adjust, such as owners on low incomes, rather than to everyone who loses.
 * Grandfathering should normally be time-limited, because a permanent exemption creates two classes of people under the same law.
 
-
+<br>
 
 ## Applying this to the related reforms
 
@@ -69,7 +69,7 @@ A workable position follows from the principles used throughout these pages:
 | Contributionist organisations, proposed in [Contributionism](https://docs.contributionism.io) | Existing shareholders and founders                                        | Choice: conversion only with the agreement the organisation's rules and company law require, and existing shares exchanged or bought out at a fair value rather than cancelled          |
 | Changes to citizenship rules, discussed in [Nationalism](https://docs.nationalism.io)         | Existing citizens and long-term residents                                 | New rules for future applicants, and any change to existing status only after individual review, with a secure alternative nationality, a right of appeal and status kept during review |
 
-
+<br>
 
 ## Where nations differ
 

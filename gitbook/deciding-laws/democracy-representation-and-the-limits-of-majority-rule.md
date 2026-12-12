@@ -8,13 +8,13 @@ description: >-
 
 Voting is the best available way to settle choices between options that are all permissible. It is not a way of discovering whether a law is just. Different institutions are competent to decide different questions, and a well-designed system gives each question to the institution suited to it.
 
-
+<br>
 
 ## What can a vote settle?
 
 A vote can settle which of several permissible options a community prefers: lower taxes or better services, a new school or a new road, one candidate or another. It reveals preferences and gives the losing side a reason to accept the result, because they had an equal chance to win. It cannot settle whether a person may be killed, enslaved or robbed. Those questions are answered by first principles, and a vote on them records only who holds power.
 
-
+<br>
 
 ## Direct and representative democracy
 
@@ -22,13 +22,13 @@ In direct democracy, citizens vote on laws themselves, through referendums and c
 
 In representative democracy, citizens elect representatives who deliberate, amend and compromise. Representatives can weigh evidence and protect minorities that a referendum might overlook, but they may also serve their own interests or those of their funders.
 
-
+<br>
 
 ## Republics, constitutions and limits on officeholders
 
 A constitutional republic limits what any majority, and any officeholder, can do. Its constitution separates powers, protects certain rights, fixes terms of office and makes fundamental rules hard to change. The point is not to frustrate majorities. It is to stop a temporary majority, or the officials it elects, from removing the conditions that let future majorities form and change their minds.
 
-
+<br>
 
 ## A majority votes itself immunity
 
@@ -42,13 +42,13 @@ The vote is procedurally valid. It records the preferences of the survivors, whi
 
 The victims' families, the surviving members of the targeted group and anyone else bound by the law should be able to challenge it, before an independent court with power to set aside laws that breach fundamental protections. Where domestic courts have been captured, international bodies may be the only forum. Killing of this kind may also be a crime under general principles of law recognised by nations, which no domestic law can excuse. See [accountability and redress after reform](../lawfare-correction-and-accountability/accountability-and-redress-after-reform.md).
 
-
+<br>
 
 ## Why the most logical law should prevail
 
 If a majority cannot make murder lawful, then votes are not the final test of law. The final test is whether a law can be justified by reason to everyone it binds. Among laws that pass that test, voting is the right way to choose. Outside it, a count of preferences carries no authority. The most logical law should be adopted even when it is not the most popular, and those who propose a law carry the burden of making its reasoning public.
 
-
+<br>
 
 ## Rights, entrenchment and independent review
 
@@ -60,7 +60,7 @@ Three safeguards protect universal protections from majorities:
 
 Each has costs. Entrenchment can protect bad rules as well as good ones, and review can move political questions to unelected judges.
 
-
+<br>
 
 ## Who checks the reviewers?
 

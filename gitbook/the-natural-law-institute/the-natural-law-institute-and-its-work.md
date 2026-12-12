@@ -8,19 +8,19 @@ description: >-
 
 The natural-law tradition asks whether reason can identify standards by which enacted law should be judged. The Natural Law Institute is one contemporary attempt to answer that question with a formal method. Much of its work is relevant to the arguments made here, and much of it is still in draft, so each source is identified by its status.
 
-
+<br>
 
 ## Which institute?
 
 Two bodies have used the name. The Natural Law Institute at the University of Notre Dame Law School held annual sessions on natural law from 1947 to 1951 and published their [proceedings](https://scholarship.law.nd.edu/naturallaw_proceedings/). It went on to found the Natural Law Forum, now the American Journal of Jurisprudence. The Natural Law Institute discussed here is a separate, contemporary organisation associated with Curt Doolittle, which publishes at [naturallawinstitute.com](https://naturallawinstitute.com).
 
-
+<br>
 
 ## What problem is it trying to solve?
 
 The Institute argues that much modern law is undecidable: its terms are vague enough that outcomes depend on the discretion of whoever applies them. Its aim is a method that makes legal questions decidable, so that a dispute can be resolved by testing claims against observable facts and agreed criteria rather than by the preferences of judges or legislators. It describes its work as "the science of universal decidability applied to law, government, economy, policy, and civilization".
 
-
+<br>
 
 ## Decidability, reciprocity and testimony in plain language
 
@@ -32,7 +32,7 @@ The Institute argues that much modern law is undecidable: its terms are vague en
 
 These ideas overlap closely with the principles and the reversed-positions test set out in [first principles: harm, consent and reciprocity](../good-laws/first-principles-harm-consent-and-reciprocity.md).
 
-
+<br>
 
 ## The research programme and its outputs
 
@@ -44,7 +44,7 @@ The Institute describes a [research programme](https://naturallawinstitute.com/r
 * The Science of Human Behavior
 * The Natural Law of Cooperation
 
-
+<br>
 
 ## Published work, working drafts and adopted positions
 
@@ -56,7 +56,7 @@ The Institute's sources fall into three categories, which should not be confused
 
 Because volume numbers and titles differ between the Institute's own pages, its work is best cited by dated page rather than by volume.
 
-
+<br>
 
 ## A dispute examined using its method
 
@@ -64,7 +64,7 @@ Take the house-sale fraud from [the worked example](../introduction/a-simple-wor
 
 The answer, that the seller imposed a cost through false testimony and owes restitution, matches the conventional result. The method's distinctive claim is that the same procedure can decide far harder cases, including whether a law itself imposes costs on one group for the benefit of another.
 
-
+<br>
 
 ## Criticisms and open questions
 

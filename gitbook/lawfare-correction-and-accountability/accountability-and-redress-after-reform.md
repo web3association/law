@@ -8,7 +8,7 @@ description: >-
 
 When an unsound law is finally changed, two questions remain. What is owed to the people it harmed? And what responsibility do the people who made and enforced it bear? The first question comes first, because the people harmed have the strongest claim.
 
-
+<br>
 
 ## Identify the harm and the remedy
 
@@ -22,7 +22,7 @@ Remedies should match the harm:
 
 The UK's response to the Post Office Horizon scandal, which quashed convictions by statute and set up compensation schemes, shows how much work redress can involve, and how long it can take when institutions resist.
 
-
+<br>
 
 ## Notice: officials who were shown the defect
 
@@ -30,19 +30,19 @@ Accountability for the officials involved depends partly on what they knew. An o
 
 Notice of a defect does not make every official who disagreed with a critic guilty of misconduct, because people can reasonably disagree about whether an argument succeeds. But notice, combined with continued harm and a failure to engage with the reasoning, is relevant to every form of accountability below.
 
-
+<br>
 
 ## Political responsibility and public explanation
 
 Legislators and ministers who made or defended an unsound law answer first to the public. They can be required to explain their decisions to an inquiry, lose office at an election or be removed from positions of responsibility. Public explanation is itself a form of accountability, because it puts the reasoning on the record.
 
-
+<br>
 
 ## Professional duties and abuse of discretion
 
 Prosecutors, police, judges and civil servants have professional duties, such as the duty to act impartially and to disclose evidence. Where they used their discretion to target people for their views, or ignored evidence that a prosecution was unjust, they can face professional discipline, dismissal or disqualification from public office. England and Wales has long treated serious misconduct in public office as a crime in its own right.
 
-
+<br>
 
 ## Criminal liability and the law at the time
 
@@ -50,19 +50,19 @@ Criminal punishment is different from political and professional accountability.
 
 Officials can still be prosecuted for acts that were crimes at the time, such as fabricating evidence, perverting the course of justice or assault, even if they committed those acts while enforcing an unjust law.
 
-
+<br>
 
 ## The exception for acts criminal under general principles of law
 
 Article 15 contains one exception. It does not prevent the trial and punishment of acts that, when committed, were criminal according to the general principles of law recognised by the community of nations. The exception reflects the principle applied after the Second World War, when leaders were tried for acts their own laws had permitted. It applies to the gravest wrongs, such as murder, enslavement and the persecution of a people, and it is the established route by which violations of universal protections can be punished even where a local law claimed to allow them. It does not cover ordinary disagreement about a contested law.
 
-
+<br>
 
 ## Independent findings and fair hearings
 
 Every form of accountability needs a fair process. Findings of misconduct should be made by bodies independent of both the officials accused and the government that replaced them, on evidence, with a right of reply and of appeal. Accountability that skips these steps becomes the next form of lawfare.
 
-
+<br>
 
 ## Repairing institutions as well as individual cases
 

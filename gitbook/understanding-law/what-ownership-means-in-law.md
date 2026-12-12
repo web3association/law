@@ -8,7 +8,7 @@ description: >-
 
 Ownership is often thought of as absolute: what is mine is mine, for ever. Law has never treated it that way. It divides ownership into separate rights, limits many of them in time or use, and charges for some of them. Seeing how ownership already works helps to judge two proposals in the related resources. The [Land](https://land.economy2.org) resource proposes a land value tax that leaves land in private hands but collects much of its rental value. [Contributionism](https://docs.contributionism.io) proposes rewarding contributions to an organisation with rights that expire, rather than with shares that last for ever.
 
-
+<br>
 
 ## Ownership as a bundle of rights
 
@@ -22,7 +22,7 @@ Lawyers describe ownership as a bundle of separate rights. The legal philosopher
 
 These rights can be separated. A landlord keeps ownership while a tenant has possession. A mortgage lender holds a claim on a house without living in it. A conservation covenant removes the right to develop land while the rest of the bundle stays with the owner. Because the rights can be separated, a law can limit one of them without taking ownership as a whole.
 
-
+<br>
 
 ## Rights that already expire
 
@@ -39,7 +39,7 @@ Many forms of property are limited in time by design.
 
 The reasons are old ones. Patents and copyright reward creation for long enough to encourage it, then let the work pass to everyone. The rule against perpetuities, developed by English courts from the seventeenth century, stops people controlling property from the grave indefinitely. Contributionism's proposal that rights earned by contribution should expire follows the same logic. It extends to company shares a limit that law already applies to inventions, creative works and trusts.
 
-
+<br>
 
 ## Limits on use
 
@@ -47,7 +47,7 @@ Owners have never been free to do anything they like with what they own. The law
 
 The same separation appears in compensation law. When public bodies in England buy land compulsorily, owners have usually been paid its market value including hope value, the chance of getting planning permission in future. Since 2024 some public bodies building affordable housing, schools or health facilities can ask for hope value to be left out. Who should receive the value that public decisions create, such as a planning permission or a new railway station, is one of the central questions in the [Land](https://land.economy2.org) resource.
 
-
+<br>
 
 ## Taxing property is not taking it
 
@@ -59,13 +59,13 @@ Constitutions and human rights treaties protect property, but they treat taking 
 
 For a land value tax, the legal questions are therefore about valuation, uniformity and appeals rather than whether the state may tax land at all. In several US states, constitutional rules requiring property to be taxed uniformly have meant that taxing land and buildings at different rates needed specific legislation or a constitutional amendment.
 
-
+<br>
 
 ## Compulsory purchase
 
 All modern states can buy land compulsorily for public purposes, paying compensation. The difficult questions are what counts as a public purpose and how compensation is measured. In Kelo v City of New London (2005) the US Supreme Court held that taking homes for a private redevelopment plan, expected to create jobs and tax revenue, was a public use. The decision was widely criticised, and many states then narrowed their own powers. The reversed-positions test explains the reaction: people who accept compulsory purchase for a road they use rarely accept it for a private developer's benefit.
 
-
+<br>
 
 ## Who may own land
 
@@ -73,7 +73,7 @@ Some countries let anyone buy land, and others restrict who may own it. Switzerl
 
 Which approach to take is a national choice. Rules on who may buy land are lawful in many systems, provided they are set by legislation, respect treaty obligations such as the European Union's rules on the free movement of capital, and leave property already owned untouched. Who may join the national community is a related but separate question, discussed in the [Nationalism](https://docs.nationalism.io) resource and in [citizenship, membership and equal treatment in law](../deciding-laws/citizenship-membership-and-equal-treatment.md).
 
-
+<br>
 
 ## What this means for the related reforms
 

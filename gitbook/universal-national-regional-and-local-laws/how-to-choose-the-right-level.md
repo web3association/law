@@ -8,7 +8,7 @@ description: >-
 
 Once a question has been identified as a convention or a local choice rather than a universal protection, the next question is who should decide it. Three tests answer it: who bears the consequences, who has the knowledge to decide well, and whether one answer is needed across a wider area. A practical check follows: whether the level chosen can carry the decision out. Some decisions are best shared, with the nation setting the process and each region choosing its own approach within it. [Where each kind of law belongs](where-each-kind-of-law-belongs.md) applies the tests to the main areas of law.
 
-
+<br>
 
 ## Why communities choose different rules
 
@@ -22,19 +22,19 @@ Communities choose different rules for reasons that have nothing to do with erro
 
 Because these differences are legitimate, the question is rarely which rule is right everywhere, and more often who should choose.
 
-
+<br>
 
 ## Test one: who bears the consequences?
 
 The central test is who bears the consequences. A decision whose effects fall almost entirely within one community belongs to that community. A decision whose effects spill over onto others gives those others a claim to be heard, and sometimes a claim to decide jointly.
 
-
+<br>
 
 ## Test two: who has the knowledge to decide well?
 
 Some decisions need knowledge that only people close to the problem have, such as the state of a local road, the needs of a particular school or how a neighbourhood uses its public spaces. Others need information that only a larger body can gather, such as flood levels along a whole river or the safety of a new medicine. A decision belongs where the knowledge needed to make it well is held, or can be gathered at reasonable cost.
 
-
+<br>
 
 ## Test three: does the answer need to be the same across a wider area?
 
@@ -42,13 +42,13 @@ Some rules matter only because everyone follows the same one. Driving on the lef
 
 Conventions also include units of measurement, filing deadlines, document formats and the formalities needed to make a contract or a will valid. They should be set at the level where coordination matters: road rules nationally, many technical standards internationally. The same test places the rules that let people trade and move between communities, such as the rules of a common market, at national level.
 
-
+<br>
 
 ## A practical check: can the level carry it out?
 
 A level should take on only what it can fund and enforce. A rule that a wealthy region can enforce may be impossible for a poorer one, and a small community may lack the courts or inspectors a rule needs. Where a lower level cannot carry out a decision well, it can share the work with its neighbours or ask a higher level to carry it out, while keeping the choice itself.
 
-
+<br>
 
 ## A river shared by several regions
 
@@ -56,7 +56,7 @@ Three regions sit along one river. The upstream region wants to allow building o
 
 Building rules for most of the upstream region's land are a local choice. The floodplain is different on all three tests. Its consequences fall partly on the regions downstream. The knowledge needed to judge the risk, of flows and flood levels along the whole river, is held by no single region. And flood rules work only if they are consistent along the river's length. The decision therefore belongs to a body in which all three regions take part, or to a shared rule for the whole river basin. Each region keeps control of the decisions whose consequences stay within it.
 
-
+<br>
 
 ## Sharing a decision between levels
 
@@ -75,7 +75,7 @@ Law in the United Kingdom already treats some statutory guidance this way: a pub
 
 Whether to share decisions in this way is itself a choice each nation makes for itself.
 
-
+<br>
 
 ## A regional study of cannabis use
 
@@ -85,13 +85,13 @@ The national process does not decide whether the study goes ahead. It sets the s
 
 Switzerland runs trials of this kind. A change to its Narcotics Act, in force from 2021 for ten years, allows scientific pilot trials of regulated cannabis sales that are limited in time, place and scope. Cities, cantons and research teams propose the trials, and the Federal Office of Public Health approves each one after consulting the canton and municipality involved. Participants must be adults who already use cannabis and live in the canton where the trial runs. By June 2025 about 10,400 adults were taking part in seven trials, whose results are meant to inform how cannabis is regulated across the country.
 
-
+<br>
 
 ## Subsidiarity
 
 Taken together, the tests produce a principle often called subsidiarity: decisions should be taken at the lowest level able to take them well, and higher levels should act only where lower ones cannot. In practice most decisions sit with regions and localities, and the national level holds what needs one answer across the country, or sets the process within which regions choose. [Where each kind of law belongs](where-each-kind-of-law-belongs.md) maps the main areas of law to each level and gives a rough split of statute law between them.
 
-
+<br>
 
 ## When local variation infringes a universal protection
 

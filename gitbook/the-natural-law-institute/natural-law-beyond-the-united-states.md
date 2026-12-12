@@ -8,13 +8,13 @@ description: >-
 
 The Natural Law Institute presents its work as a science that applies to any society. Its talking points describe its focus on the English-speaking world and then Europe as an application of that science to the societies that differ least from it. Whether its proposals travel depends on separating what is general in them from what depends on US institutions.
 
-
+<br>
 
 ## What makes a claim general rather than American?
 
 A claim is general if it would hold in any legal system: that disputes should be decidable, that legislation should be tested before it takes effect, that laws should expire unless renewed, and that no one may impose costs on others without consent. A claim is American if it depends on features of the US system: a federal structure of states, a written constitution with judicial review, a president, and a common-law tradition inherited from England. Much of the drafted constitution mixes the two.
 
-
+<br>
 
 ## The proposal in a parliamentary system
 
@@ -24,7 +24,7 @@ Take the United Kingdom, a parliamentary system with no codified constitution, i
 * Placing natural law above legislation would conflict with parliamentary sovereignty. It would require a codified constitution and courts with power to set aside Acts, a larger change than anything proposed for the United States.
 * Devolution to Scotland, Wales and Northern Ireland already offers a model of regional autonomy, but Westminster can in principle withdraw devolved powers, unlike powers guaranteed in a federal constitution.
 
-
+<br>
 
 ## The proposal in a jurisdiction with several legal systems
 
@@ -34,7 +34,7 @@ Take a country with several legal systems side by side, such as Canada, where Qu
 * The Institute's view of the common law as closest to natural law would need fresh justification in a civil-law system, which reaches similar results through codes rather than precedent. Its draft article on the rule of law asserts that continental, Napoleonic law departs from natural law, and a civil-law jurisdiction would need to see that claim argued rather than assumed.
 * Religious personal law raises the hardest question: whether a community may govern its members by rules that some of them reject. The answer given here, that dissenters keep universal protections and the right to leave, would have to be built into any such arrangement.
 
-
+<br>
 
 ## Universal natural law and national choices
 
@@ -44,7 +44,7 @@ Those proposals may be right. The Institute may show that its design applies rec
 
 The line falls at the universal protections. Reciprocity grounds those, and no nation-state may set them aside. The institutions that apply them, along with membership and culture, are choices that different peoples make for themselves. A better design can be argued for, tested and shown to work, but it should be adopted by consent rather than imposed.
 
-
+<br>
 
 ## Objections and unresolved questions
 

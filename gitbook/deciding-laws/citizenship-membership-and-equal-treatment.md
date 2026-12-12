@@ -8,7 +8,7 @@ description: >-
 
 Every political community decides who belongs. Nations decide who becomes a citizen, communities decide who may join their associations, and organisations decide who may vote on their affairs. The [Nationalism](https://docs.nationalism.io) resource compares civic, cultural and ancestral models of national membership. The question here is what law currently allows each kind of community to decide, and which protections apply to everyone whatever the membership rules.
 
-
+<br>
 
 ## Three questions about membership
 
@@ -18,7 +18,7 @@ Membership rules answer three separate questions, and law treats each differentl
 2. **What difference does membership make?** Which rights are reserved to members, and which apply to everyone.
 3. **How can membership be lost?** By choice, because it was obtained by fraud, or by a decision of the community.
 
-
+<br>
 
 ## Who becomes a citizen at birth
 
@@ -26,7 +26,7 @@ States follow two main principles, often in combination. Under jus soli, birth o
 
 International law does not require either principle, but it does require states to avoid leaving people stateless. The Universal Declaration of Human Rights (1948) states that everyone has the right to a nationality and that no one shall be arbitrarily deprived of it. The Convention on the Reduction of Statelessness (1961) requires the states that are party to it to grant nationality, subject to conditions, to people born on their territory who would otherwise be stateless.
 
-
+<br>
 
 ## Preferences for descendants and kin
 
@@ -40,7 +40,7 @@ Many countries give people descended from the nation an easier route to citizens
 
 International law generally permits these preferences. The International Convention on the Elimination of All Forms of Racial Discrimination (1965) does not apply to distinctions between citizens and non-citizens (Article 1(2)), and does not affect states' laws on nationality, citizenship or naturalisation, provided those laws do not discriminate against any particular nationality (Article 1(3)). A preference for the nation's own descendants is therefore generally treated as lawful, although critics argue that it can amount to ethnic discrimination. A rule barring applicants of one named nationality from naturalising would not be lawful.
 
-
+<br>
 
 ## What membership may change, and what it may not
 
@@ -55,13 +55,13 @@ It may not make a difference to the universal protections. The European Conventi
 
 Where the line falls for voting varies. Citizens of a European Union country may vote in local elections wherever they live in the Union. New Zealand lets permanent residents vote in national elections. Scotland and Wales have let foreign nationals who live there lawfully vote in their devolved elections since 2021. Other countries reserve all voting to citizens. Each is a lawful choice.
 
-
+<br>
 
 ## Equal treatment among citizens
 
 Once a person is a citizen, most legal systems require that they be treated as an equal citizen, whatever route they took. In Biao v Denmark (2016) the Grand Chamber of the European Court of Human Rights found that a Danish rule exempting people who had been citizens for 28 years from a family reunification requirement discriminated indirectly against citizens who had naturalised later in life, most of whom were of foreign ethnic origin. A state may choose whom it admits, but having admitted someone as a citizen it generally may not create a second class of citizen.
 
-
+<br>
 
 ## Losing citizenship
 
@@ -74,7 +74,7 @@ Citizenship can be given up voluntarily, and most states can withdraw it where i
 
 The [Nationalism](https://docs.nationalism.io) resource considers whether a nation seeking ancestral self-determination might reconsider recent naturalisations, and proposes safeguards: an individual review of each case, a secure alternative nationality before any citizenship is withdrawn, a right to challenge decisions, and status kept while cases are reviewed. Under current law such a programme would also face the bar on statelessness, the prohibition on arbitrary deprivation of nationality, the equal treatment of citizens established in Biao, and, within the European Union, individual proportionality review. A nation can amend its own constitution and can withdraw from some treaties, but deciding what counts as arbitrary is where most disputes would arise. Changing the rules for future applicants is far easier to justify than withdrawing citizenship already held. See [changing the rules fairly](changing-the-rules-fairly.md).
 
-
+<br>
 
 ## Private associations and organisations
 
@@ -86,7 +86,7 @@ Freedom of association lets people form clubs, faiths and societies with their o
 
 Organisations that tie voting rights to contribution, as [Contributionism](https://docs.contributionism.io) proposes, are lawful in most systems, because contribution is not a protected characteristic. A cooperative may restrict membership to its workers or customers. What an organisation may not do is use contribution rules as cover for excluding people from employment on grounds such as ethnicity or sex.
 
-
+<br>
 
 ## Testing a proposed membership rule
 

@@ -16,7 +16,7 @@ Agreeing that something is wrong does not settle how to respond to it. Communiti
 
 The aim is a legal order in which universal protections apply to everyone and no group's preferences, liberal or nationalist, are imposed on people who do not share them.
 
-
+<br>
 
 ## What is covered
 
@@ -32,7 +32,7 @@ The aim is a legal order in which universal protections apply to everyone and no
 * **Background:** A short history of legal ideas and traditions.
 * **Resources:** Connections to the related resources, how to find and read the law, a glossary, and sources and further reading.
 
-
+<br>
 
 ## What is not covered
 

@@ -8,19 +8,19 @@ description: >-
 
 Agreeing that an act is wrong is the start of the legal question, not the end. People who agree that fraud and murder should be prohibited may still disagree, reasonably, about how to respond to them.
 
-
+<br>
 
 ## The prohibition and the response
 
 A law has two parts: the rule that says what is wrong, and the response that says what happens when the rule is broken. The first can be universal while the second varies. Communities can share a prohibition on fraud while choosing different remedies, sentences and procedures, just as they share a prohibition on wrongful killing while classifying it differently.
 
-
+<br>
 
 ## What is owed to the victim?
 
 Return to the house sold under false pretences in [the worked example](../introduction/a-simple-worked-example.md). The buyer has lost £60,000. What the buyer is owed is restoration: the cost of the repairs, or the return of the price in exchange for the house. Restitution and compensation look backwards and repair the loss. They are the responses that most directly answer the wrong done to the victim.
 
-
+<br>
 
 ## What is punishment for?
 
@@ -32,7 +32,7 @@ Punishment serves several aims, and each points to a different response:
 * **Rehabilitation:** the penalty helps the offender stop offending.
 * **Restitution:** the offender repairs the harm.
 
-
+<br>
 
 ## Comparing responses to fraud and murder
 
@@ -40,7 +40,7 @@ For the fraud, repayment restores the buyer but may leave future buyers exposed 
 
 Murder is different. No repayment can repair the loss of a life. The response has to rely on retribution, incapacitation and deterrence, with compensation to the family as a secondary remedy. That is why every legal system treats murder as one of its most serious offences, even where sentences differ.
 
-
+<br>
 
 ## Proportionality and evidence
 
@@ -48,7 +48,7 @@ Whatever its aims, a response should be proportionate to the wrong. A penalty fa
 
 The evidence on deterrence is clearer about certainty than about severity. Reviews of the research, such as Daniel Nagin's in 2013, find that the likelihood of being caught deters crime more than the length of the sentence, and that longer sentences add little deterrence once a penalty is already substantial. That suggests reliable detection and prompt prosecution may protect future victims more than harsher sentences. See [what the evidence can establish](../evidence-and-open-questions/what-the-evidence-can-establish.md).
 
-
+<br>
 
 ## How far may sentences vary?
 

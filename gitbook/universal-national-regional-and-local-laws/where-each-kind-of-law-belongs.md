@@ -8,7 +8,7 @@ description: >-
 
 This page applies the tests in [how to choose the right level](how-to-choose-the-right-level.md) to the main areas of law. Very little law needs to be the same everywhere. The prohibitions on a handful of grave wrongs, and a few minimum standards for how any response to them is handled, make up the universal part. Matters that need one answer across a whole country, such as defence, the currency and the rules of a common market, belong at national level. Most of the rest, including public services, policing, criminal procedure and sentencing, belongs to regions, and decisions whose effects stay within a community belong to localities. In some areas, such as health and drugs, a decision can be shared: the nation sets the process and the guidance, and each region chooses its own approach within them. Applied to the US federal statute book, these principles would keep about half of it at national level and move most of the rest to regions. Across a whole legal system, roughly half to two-thirds of statute law would sit at regional level.
 
-
+<br>
 
 ## Prohibitions and responses
 
@@ -16,7 +16,7 @@ A law about a wrong has two parts. The prohibition says that an act is wrong. Th
 
 The universal level adds only minimum standards that any response must meet: a fair hearing before an independent decision-maker, punishment proportionate to the wrong, and no cruel or degrading treatment. How responses can legitimately differ within those limits is covered in [one wrong, several possible responses](../punishment-remedies-and-justice/one-wrong-several-possible-responses.md) and [due process and justice across jurisdictions](../punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions.md).
 
-
+<br>
 
 ## The four levels at a glance
 
@@ -27,7 +27,7 @@ The universal level adds only minimum standards that any response must meet: a f
 | Regional  | Most public services, and the response to wrongs                                                | Policing, criminal procedure and sentencing, health, education, welfare, much family and property law, planning frameworks, land value tax |
 | Local     | Decisions whose effects stay within a community                                                 | Bylaws, individual planning decisions, licensing, local services, the language of local schools, membership of local communities           |
 
-
+<br>
 
 ## The rule and the response, area by area
 
@@ -49,13 +49,13 @@ The universal level adds only minimum standards that any response must meet: a f
 
 Decisions that cross boundaries, such as building on the floodplain of a river shared by several regions, are worked through in [how to choose the right level](how-to-choose-the-right-level.md#a-river-shared-by-several-regions), which also shows [how the nation and a region can share a decision](how-to-choose-the-right-level.md#sharing-a-decision-between-levels).
 
-
+<br>
 
 ## Universal
 
 The universal level holds the prohibitions examined in [which laws could apply everywhere?](which-laws-could-apply-everywhere.md): against wrongful killing, violence, enslavement, theft and fraud. It also holds the minimum standards that any response must meet, because a sound prohibition enforced unfairly still wrongs the people it binds. Definitions at the margins, such as the degrees of murder or the age of consent, can vary within the principle.
 
-
+<br>
 
 ## National
 
@@ -68,7 +68,7 @@ The universal level holds the prohibitions examined in [which laws could apply e
 * **Process and guidance for areas the regions run**, such as health, drugs and public services: the evidence and risks a region must weigh, the safeguards any approach must include, and how regional trials are approved and evaluated.
 * **Enforcing universal protections throughout the territory**, including a final court of appeal that anyone can reach when a lower level fails them.
 
-
+<br>
 
 ## Regional
 
@@ -78,7 +78,7 @@ The universal level holds the prohibitions examined in [which laws could apply e
 * **Much private law**, such as family and property law. US states, Quebec and Scotland each keep their own, as [legal pluralism in practice](../evidence-and-open-questions/legal-pluralism-in-practice.md) shows.
 * **Planning frameworks and land value taxation**, which the [Tax](https://tax.economy2.org) and [Land](https://land.economy2.org) resources argue suit regional and local government.
 
-
+<br>
 
 ## Local
 
@@ -88,7 +88,7 @@ The universal level holds the prohibitions examined in [which laws could apply e
 * **Local services and amenities.**
 * **The language of local schools and services, and membership of local communities.** The language mainly affects the community that uses it, and both sit within the universal protections that every resident keeps.
 
-
+<br>
 
 ## A rough split by level
 
