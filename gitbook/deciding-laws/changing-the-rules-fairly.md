@@ -6,7 +6,7 @@ description: >-
 
 # Changing the rules fairly: transition, expectations and compensation
 
-Every reform changes rules that someone has relied on. A land value tax changes the return on land that owners bought at prices set under the old rules. Replacing taxes on work changes the plans of workers and savers. A holding charge on money changes the cost of keeping savings in cash. Converting a company to a contributionist structure changes what existing shareholders own. Changing citizenship rules changes who can belong. Law does not forbid any of these changes, but it does constrain how they are made. The sections below set out what people are entitled to rely on, the tools that make a transition fair, and how they apply to the reforms proposed in the related resources.
+Every reform changes rules that someone has relied on. A land value tax changes the return on land that owners bought at prices set under the old rules. Replacing taxes on work changes the plans of workers and savers. A holding charge on money changes the cost of keeping savings in cash. Converting a company to a contributionist structure changes what existing shareholders own. Changing citizenship rules changes who can belong. Law does not forbid any of these changes, but it does constrain how they are made. The sections below set out what people are entitled to rely on, the tools that make a transition fair, and how they apply to the reforms proposed in the related topics.
 
 <br>
 

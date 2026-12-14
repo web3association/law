@@ -30,7 +30,7 @@ The aim is a legal order in which universal protections apply to everyone and no
 * **The Natural Law Institute:** Its work on decidability and reciprocity, its constitutional proposals for the United States, and how they might apply elsewhere.
 * **Evidence and open questions:** How existing legal systems combine shared and local law, and what evidence can and cannot establish.
 * **Background:** A short history of legal ideas and traditions.
-* **Resources:** Connections to the related resources, how to find and read the law, a glossary, and sources and further reading.
+* **Resources:** Connections to related topics, how to find and read the law, a glossary, and sources and further reading.
 
 <br>
 
@@ -38,6 +38,6 @@ The aim is a legal order in which universal protections apply to everyone and no
 
 * Legal advice. Nothing here should be relied on for a particular case in any jurisdiction.
 * Detailed accounts of any one country's legal code. Real jurisdictions appear as examples, and each example names its jurisdiction.
-* The models of national membership, which the [Nationalism](https://docs.nationalism.io) resource covers.
-* The design of tax, land and money systems, which the [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) resources cover. Their legal questions appear here only as examples.
+* The models of national membership, which the [Nationalism](https://docs.nationalism.io) documentation covers.
+* The design of tax, land and money systems, which the [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) documentation covers. Their legal questions appear here only as examples.
 * A full treatment of international law or criminal procedure.

@@ -23,4 +23,4 @@ Law sits alongside related work across Politics2 and Economy2. Each connection b
 
 ## Each case stands on its own
 
-Evidence for one reform does not show that another is right. Each resource sets out its own reasoning, evidence and limitations, and each can be adopted without the others.
+Evidence for one reform does not show that another is right. Each topic sets out its own reasoning, evidence and limitations, and each reform can be adopted without the others.

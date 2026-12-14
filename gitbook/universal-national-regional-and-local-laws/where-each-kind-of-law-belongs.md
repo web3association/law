@@ -60,7 +60,7 @@ The universal level holds the prohibitions examined in [which laws could apply e
 ## National
 
 * **Defence and foreign relations**, because the country acts as one towards others.
-* **The currency and the taxes that fund national responsibilities.** Taxes belong at the level that spends them and whose base they draw on. The [Tax](https://tax.economy2.org) resource proposes a holding charge on the national currency for this purpose.
+* **The currency and the taxes that fund national responsibilities.** Taxes belong at the level that spends them and whose base they draw on. The [Tax](https://tax.economy2.org) documentation proposes a holding charge on the national currency for this purpose.
 * **Rules for a common market**, such as the formalities that let contracts and companies work across regions, insolvency, and weights, measures and product standards.
 * **Conventions that need one answer across the country**, such as which side of the road to drive on.
 * **A common language for national services**, alongside whatever languages communities use locally.
@@ -76,7 +76,7 @@ The universal level holds the prohibitions examined in [which laws could apply e
 * **Most public services**, including health, education and welfare. Their design belongs where they are funded and used.
 * **New approaches within national guidance**, such as a study of regulated access to a drug. A region that departs from the guidance must show that its approach is reasonable, and it answers for how the approach is carried out.
 * **Much private law**, such as family and property law. US states, Quebec and Scotland each keep their own, as [legal pluralism in practice](../evidence-and-open-questions/legal-pluralism-in-practice.md) shows.
-* **Planning frameworks and land value taxation**, which the [Tax](https://tax.economy2.org) and [Land](https://land.economy2.org) resources argue suit regional and local government.
+* **Planning frameworks and land value taxation**, which the [Tax](https://tax.economy2.org) and [Land](https://land.economy2.org) documentation argues suit regional and local government.
 
 <br>
 
