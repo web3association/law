@@ -63,7 +63,7 @@
 
 ## Resources
 
-* [Connections to related resources](resources/connections-to-related-resources.md)
+* [Connections to related topics](resources/connections-to-related-topics.md)
 * [Finding and reading the law](resources/finding-and-reading-the-law.md)
 * [Glossary](resources/glossary.md)
 * [Sources and further reading](resources/sources-and-further-reading.md)

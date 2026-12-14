@@ -1,4 +1,4 @@
-# Connections to related resources
+# Connections to related topics
 
 Law sits alongside related work across Politics2 and Economy2. Each connection below highlights a shared legal question where reading the linked pages deepens the picture.
 
