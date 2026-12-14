@@ -52,7 +52,7 @@ More and more decisions about payments and entitlements are made or prompted by 
 
 Australia's Robodebt scheme, which from 2016 used income averaging to raise welfare debts automatically, failed all three. Recipients were expected to disprove debts the system had calculated, and a Royal Commission reported in 2023 that the scheme was neither fair nor legal. In the Netherlands, thousands of families were wrongly accused of childcare benefit fraud, partly through automated risk profiling, and the government resigned over the scandal in January 2021.
 
-The same questions apply to decisions taken by code on Web3 networks, such as a payment withheld by a smart contract. The [Money](https://money.economy2.org) resource explains how such networks operate.
+The same questions apply to decisions taken by code on Web3 networks, such as a payment withheld by a smart contract. The [Money](https://money.economy2.org) documentation explains how such networks operate.
 
 <br>
 
