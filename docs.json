@@ -5,25 +5,21 @@
   "favicon": "/favicon.png",
   "colors": {
     "primary": "#00005B",
-    "light": "#00005B",
+    "light": "#346DDB",
     "dark": "#346DDB"
   },
   "appearance": {
     "default": "dark"
   },
   "navigation": {
-    "groups": [
-      {
-        "group": "Law",
-        "pages": [
-          "overview",
-          "foreword-and-disclaimers"
-        ]
-      },
+    "pages": [
+      "overview",
+      "scope",
+      "foreword-and-disclaimers",
       {
         "group": "Introduction",
         "pages": [
-          "introduction/law-at-a-glance",
+          "introduction/the-argument-in-brief",
           "introduction/a-simple-worked-example",
           "introduction/common-questions"
         ]
@@ -124,7 +120,7 @@
     },
     {
       "source": "/law/introduction/law-at-a-glance",
-      "destination": "/introduction/law-at-a-glance"
+      "destination": "/introduction/the-argument-in-brief"
     },
     {
       "source": "/law/introduction/a-simple-worked-example",

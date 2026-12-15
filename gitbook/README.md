@@ -4,40 +4,31 @@
 
 Every society has to decide what its members may require of one another. Some answers are hard to dispute: people should not be killed, assaulted, enslaved, robbed or defrauded. Others vary from place to place: which language public services use, how land may be developed, who may settle and on what terms. Law is the means by which those answers become binding.
 
-The argument developed here is that a good law follows from first principles and can be justified to everyone it binds, including the people who voted against it. A majority can choose between options that are all permissible, but a vote cannot make an unjust law just. If a faction killed members of another group, gained a majority as a result and voted itself immunity, the vote would record a preference. It would not make the killing lawful in any sense that matters.
+A good law follows from first principles and can be justified to everyone it binds, including the people who voted against it. A majority can choose between options that are all permissible, but a vote cannot make an unjust law just.
 
-From that starting point, three kinds of rule can be distinguished:
-
-* **Universal protections** against wrongs such as murder, assault, enslavement, theft and fraud, which have a strong claim to apply everywhere.
-* **Conventions**, such as which side of the road to drive on, where the content matters less than everyone following the same rule.
-* **Local choices**, such as language, land use, membership and public services, where different peoples can legitimately decide differently.
-
-Agreeing that something is wrong does not settle how to respond to it. Communities that share a prohibition on fraud may still choose different remedies, punishments and procedures. And a law presented as universal but resting on one group's preferences can be used to suppress others, which is why lawfare, correction and accountability have a section of their own.
-
-The aim is a legal order in which universal protections apply to everyone and no group's preferences, liberal or nationalist, are imposed on people who do not share them.
+Three kinds of rule can therefore be distinguished: universal protections, which have a strong claim to apply everywhere, conventions, where everyone following the same rule matters more than its content, and local choices, where different peoples can legitimately decide differently.
 
 <br>
 
-## What is covered
+## Outcomes
 
-* **Introduction:** The argument at a glance, a worked example and answers to common questions.
-* **Understanding law:** What gives a rule legal force, the main types of law, how international law, constitutions and domestic law fit together, and what ownership means in law.
-* **Good laws:** The first principles behind universal protections, and a method for testing any proposed or existing law.
-* **Deciding laws:** What voting can and cannot settle, how law can protect different ways of life, what law allows membership rules to do, how laws should be proposed, scrutinised and reviewed, and how to change rules fairly.
-* **Universal, national, regional and local laws:** Which laws could apply everywhere, how to choose the right level for a decision, and where each kind of law belongs.
-* **Punishment, remedies and justice:** Why one wrong can justify several responses, and the due process that makes any response fair.
-* **Lawfare, correction and accountability:** How to recognise lawfare, challenge an unsound law, escalate when reform is refused, and secure redress.
-* **The Natural Law Institute:** Its work on decidability and reciprocity, its constitutional proposals for the United States, and how they might apply elsewhere.
-* **Evidence and open questions:** How existing legal systems combine shared and local law, and what evidence can and cannot establish.
-* **Background:** A short history of legal ideas and traditions.
-* **Resources:** Connections to related topics, how to find and read the law, a glossary, and sources and further reading.
+* Everyone is protected against wrongs such as murder, assault, enslavement, theft and fraud, whoever holds power.
+* Laws can be justified to everyone they bind, including those who voted against them.
+* Peoples with different ways of life can live by their own choices, and no group's preferences, liberal or nationalist, are imposed on people who do not share them.
+* People know in advance what the law requires of them, and it is applied in the same way to everyone in the same position.
+* The law cannot be used as a weapon against opponents.
+* Laws that fail are corrected, and the people they harmed are put right.
 
 <br>
 
-## What is not covered
+## Recommendations
 
-* Legal advice. Nothing here should be relied on for a particular case in any jurisdiction.
-* Detailed accounts of any one country's legal code. Real jurisdictions appear as examples, and each example names its jurisdiction.
-* The models of national membership, which the [Nationalism](https://docs.nationalism.io) documentation covers.
-* The design of tax, land and money systems, which the [Tax](https://tax.economy2.org), [Land](https://land.economy2.org) and [Money](https://money.economy2.org) documentation covers. Their legal questions appear here only as examples.
-* A full treatment of international law or criminal procedure.
+* **Protect everyone against basic wrongs:** Apply [universal protections](universal-national-regional-and-local-laws/which-laws-could-apply-everywhere.md) to everyone in a territory, and place them beyond the reach of a majority vote.
+* **Test every law:** State its purpose and principle, [reverse the positions](good-laws/what-makes-a-good-law.md), check that it is clear and compare it with narrower alternatives.
+* **Leave other choices to the people affected:** Decide matters such as language, land use and membership [at the level that bears the consequences](universal-national-regional-and-local-laws/how-to-choose-the-right-level.md), within the universal protections.
+* **Protect dissenters within every community:** Where a community governs itself, keep [its members' universal protections](deciding-laws/protecting-different-ways-of-life.md), their freedom to argue for change and their freedom to leave with their property.
+* **Share prohibitions but allow different responses:** Let communities choose their own [remedies, punishments and procedures](punishment-remedies-and-justice/one-wrong-several-possible-responses.md), provided each meets the standards of [due process](punishment-remedies-and-justice/due-process-and-justice-across-jurisdictions.md).
+* **Make laws in the open:** Publish [the purpose, evidence and draft](deciding-laws/reasoned-law-making-in-practice.md), have an independent body scrutinise it before the vote and give reasons for the decision.
+* **Build in review:** Say in advance what evidence would show that a law is not working, then [amend it, repeal it or let it expire](deciding-laws/reasoned-law-making-in-practice.md#amend-repeal-or-let-the-law-expire).
+* **Change rules fairly:** Where people have relied on the old rules, use [notice, phasing and compensation](deciding-laws/changing-the-rules-fairly.md).
+* **Challenge laws that fail the tests:** Keep [independent routes to reform](lawfare-correction-and-accountability/challenging-a-law-and-securing-reform.md) open, and provide [redress](lawfare-correction-and-accountability/accountability-and-redress-after-reform.md) to the people an unsound law has harmed.
